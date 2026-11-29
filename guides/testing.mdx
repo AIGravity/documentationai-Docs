@@ -42,6 +42,8 @@ A local run is not the whole story. These only happen once the agent is pushed:
 
 The `gravity` Python package, which handles approvals, memory and mid-run questions, exists only on Gravity and cannot be installed on your machine. Import it behind a guard and test those paths with a hosted run. `Gravity.agent.md` shows the guard.
 
+If a hosted test run fails, your answers are kept. Press **Run again** to start a fresh run with the same answers, without being asked the questions again. The run does not continue from where it stopped. If an answer is missing, the test starts at the first question without one.
+
 <Callout kind="tip">
 
 You can run your own version from the web app before it is approved. Use it the way a person would, and turn each thing that looks wrong into a rule, a test and a new version.
