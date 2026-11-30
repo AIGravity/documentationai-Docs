@@ -42,6 +42,9 @@ What shipped in Gravity itself, grouped by release window.
 - An agent whose trigger was built against a step version this platform does not run now runs: the trigger is pinned to the version that is installed, and where that is impossible the reason is shown instead of the agent silently never running.
 - Turning on a trigger reports what the engine objected to, rather than a generic error.
 - Importing an agent built with older versions of its steps no longer fails with a server error.
+- A run that hits a memory or log-size limit now fails with the engine's own message instead of showing an internal error. [Testing your agent](/guides/testing)
+- A timed-out run now names the step that ran long instead of showing an empty error panel, and a queued run shows as running. [Testing your agent](/guides/testing)
+- Agents scheduled at minute intervals now run on newer platform versions instead of failing. [What Gravity gives every agent](/concepts/platform-features)
 
 ## CLI releases
 
