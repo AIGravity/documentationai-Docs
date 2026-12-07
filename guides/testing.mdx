@@ -59,4 +59,4 @@ gravity logs <run id>      # the timeline of one run
 
 A run that fails tells you three things: what went wrong in one sentence, which step it failed on, and whose side the fix is on. A connection that needs reconnecting, a value still pointing at your own account, or a step to correct comes back as yours to fix, together with what to do about it. A failure on Gravity's side is labelled as one, so you do not go looking for a bug that is not in your agent. The app's own error message sits underneath, and the full technical text stays folded away for when you want to send it on.
 
-A run that hits a memory, log-size or time limit is reported the same way: as a failed run with the engine's own message, not as an internal error.
+A run that hits a memory or log-size limit, or runs out of quota, is reported as a failed run with the engine's own message and the step it stopped on, not as an internal error; a run that times out keeps its timeout outcome and carries the same explanation, naming the step that ran long.
