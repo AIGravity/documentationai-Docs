@@ -73,6 +73,12 @@ Good habits on every model call:
 - Ask for structured output, and send only the fields the model needs.
 - Keep at most two calls in flight, and have a fallback when a call fails. A failed model call should drop a sentence, not the run.
 
+### Price ceiling on AI steps
+
+In an agent built in the visual tool editor, Gravity automatically replaces an AI step's model if its price is above Gravity's ceiling. The replacement is the most capable model from the same vendor that fits under the ceiling. Gravity does not ask before making the swap, so the named model is a preference, not a guarantee.
+
+If Gravity cannot price the model, or the vendor has no model under the ceiling, Gravity leaves the named model unchanged.
+
 ## Reading the web directly
 
 Outbound HTTPS is open, so your code can read public pages and APIs itself. Anything that acts on an account still goes through a tool, so the person's connection and approvals apply. Some sites refuse visits from cloud servers, so a source that works from your laptop is not proven until a run on Gravity reads it.

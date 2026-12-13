@@ -39,6 +39,17 @@ There is no submit command. Tell the Gravity team:
 
 `gravity agents` shows the review status, the team's notes, and why an agent is switched off if it is.
 
+### The submission test run
+
+Once the checks pass, Gravity runs your version end to end for real: it sends the email and does the work. The builder dashboard shows where it got to:
+
+- "Running your agent…"
+- "Checks passed — ready to publish"
+- "Checks passed — resume to publish" when no run was needed
+- "Test run failed — resume to retry"
+
+The run stays with the submission, so the team can review what the version actually did rather than a description of it. The reviewer can also run the version themselves.
+
 When the review finds something to fix, the findings come back to you in your builder dashboard as a list rather than a paragraph. Each finding says how serious it is, which step it is about (named the way you named that step), what the problem is, and, when the reviewer has one, a suggestion. The submission is marked "New feedback" until you open it.
 
 A version that is turned down opens with a short note from the team saying what needs to change, above the findings. Read that first: it is the decision, and the findings are the detail behind it.
